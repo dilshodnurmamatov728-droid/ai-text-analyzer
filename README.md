@@ -1,6 +1,14 @@
 # AI Text Analyzer
 
-A Python-based text analysis tool that analyzes text using local NLP techniques and OpenAI API.
+A Python-based text analysis tool that combines traditional NLP techniques with AI-powered analysis.
+
+Analyze text for:
+
+- 📊 Basic text statistics
+- 😊 Sentiment
+- 🔤 Word frequency
+- 🧠 AI-powered insights
+- ✍️ Writing improvement suggestions
 
 ## Features
 
